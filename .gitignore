@@ -1,0 +1,29 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+
+# Virtual env
+venv/
+.env/
+
+# Data (large files)
+data/processed/*.pkl
+data/processed/*.parquet
+
+# Output (generated files)
+output/*.png
+output/*.csv
+output/*.txt
+
+# IDE
+.vscode/
+.idea/
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Cache
+.ruff_cache/
